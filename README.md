@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+Useful links:
+
+Federated Identity Credential:
+1. Supported entra cross fic flows https://github.com/arsenvlad/entra-cross-tenant-app-fic-managed-identity
 <!--
 **milkicz/milkicz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
