@@ -2,11 +2,14 @@
 
 Useful links:
 
-Federated Identity Credential:
+IAM:
 1. Supported entra cross fic flows https://github.com/arsenvlad/entra-cross-tenant-app-fic-managed-identity
+2. Configure Microsoft Entra for Zero Trust https://learn.microsoft.com/en-us/entra/fundamentals/zero-trust-protect-identities
 
-AuthZ&AuthN Microservices:
-1. https://microservices.io/post/architecture/2025/05/28/microservices-authn-authz-part-2-authentication.html
+Architecture:
+1. AuthZ&AuthN Microservices https://microservices.io/post/architecture/2025/05/28/microservices-authn-authz-part-2-authentication.html
+2. BFF Pattern https://learn.microsoft.com/en-us/azure/architecture/patterns/backends-for-frontends
+   
 <!--
 **milkicz/milkicz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
