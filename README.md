@@ -4,6 +4,9 @@ Useful links:
 
 Federated Identity Credential:
 1. Supported entra cross fic flows https://github.com/arsenvlad/entra-cross-tenant-app-fic-managed-identity
+
+AuthZ&AuthN Microservices:
+1. https://microservices.io/post/architecture/2025/05/28/microservices-authn-authz-part-2-authentication.html
 <!--
 **milkicz/milkicz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
