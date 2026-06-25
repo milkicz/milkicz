@@ -9,6 +9,8 @@ IAM:
 Architecture:
 1. AuthZ&AuthN Microservices https://microservices.io/post/architecture/2025/05/28/microservices-authn-authz-part-2-authentication.html
 2. BFF Pattern https://learn.microsoft.com/en-us/azure/architecture/patterns/backends-for-frontends
+3. TOGAF https://www.opengroup.org/togaf
+4. Azure Well Architected-Framework https://learn.microsoft.com/en-us/azure/well-architected/what-is-well-architected-framework
    
 <!--
 **milkicz/milkicz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
